@@ -68,7 +68,13 @@ This installs dependencies for the root, server, and client.
 
 ### 2. Configure environment
 
-Edit `server/.env` with your MySQL credentials:
+Copy the example file and fill in your credentials:
+
+```bash
+cp server/.env.example server/.env
+```
+
+Then edit `server/.env` with your MySQL credentials:
 
 ```
 DB_HOST=localhost
@@ -76,9 +82,11 @@ DB_PORT=3306
 DB_USER=root
 DB_PASSWORD=your_password
 DB_NAME=hotel_alura_pe
-JWT_SECRET=hotel_alura_secret_key_2024
+JWT_SECRET=your_jwt_secret_key
 PORT=3001
 ```
+
+> **Note:** The `.env` file is excluded from git. The `.env.example` file is included as a template.
 
 ---
 
