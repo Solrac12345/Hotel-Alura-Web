@@ -6,7 +6,44 @@ Hotel management system built with React + Express.js + MySQL.
 
 - **Node.js** (v18 or higher)
 - **MySQL** running on port 3306
-- Database `hotel_alura_pe` created with tables: `usuarios`, `reservas`, `huespedes`
+- Database `hotel_alura_pe` created (see [Database Schema](#database-schema) below)
+
+## Database Schema
+
+Run the following SQL to create the database and tables:
+
+```sql
+CREATE DATABASE IF NOT EXISTS hotel_alura_pe;
+USE hotel_alura_pe;
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(50) NOT NULL UNIQUE,
+    contrasena VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE reservas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    fecha_entrada DATE NOT NULL,
+    fecha_salida DATE NOT NULL,
+    valor VARCHAR(20) NOT NULL,
+    forma_de_pago VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE huespedes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    fecha_nacimiento DATE NOT NULL,
+    nacionalidad VARCHAR(100) NOT NULL,
+    telefono VARCHAR(20) NOT NULL,
+    id_reserva INT NOT NULL,
+    FOREIGN KEY (id_reserva) REFERENCES reservas(id)
+);
+
+-- Default admin user (change password after first login)
+INSERT INTO usuarios (usuario, contrasena) VALUES ('admin', 'admin');
+```
 
 ## Project Structure
 
