@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "newReservation": "Nueva Reserva",
+    "search": "Búsqueda",
+    "user": "Usuario",
+    "logout": "Cerrar Sesión",
+    "system": "Sistema de Gestión",
+    "language": "Idioma"
+  },
+  "login": {
+    "title": "Hotel Alura",
+    "subtitle": "Sistema de Gestión",
+    "user": "Usuario",
+    "userPlaceholder": "Ingrese su usuario",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Ingrese su contraseña",
+    "submit": "INICIAR SESIÓN",
+    "loading": "Ingresando...",
+    "errorLogin": "Error al iniciar sesión",
+    "errorConnection": "Error de conexión con el servidor"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido",
+    "description": "Sistema de gestión hotelera Hotel Alura. Administre reservas y huéspedes de forma rápida y sencilla.",
+    "reservationCard": "Registro de Reservas",
+    "reservationCardDesc": "Crear una nueva reserva",
+    "searchCard": "Búsqueda",
+    "searchCardDesc": "Buscar reservas y huéspedes"
+  },
+  "reserva": {
+    "title": "Nueva Reserva",
+    "subtitle": "Complete los datos de la reserva",
+    "checkIn": "Fecha de Entrada",
+    "checkOut": "Fecha de Salida",
+    "value": "Valor",
+    "perNight": "por noche",
+    "paymentMethod": "Forma de Pago",
+    "next": "SIGUIENTE",
+    "saving": "Guardando...",
+    "errorDates": "Seleccione ambas fechas",
+    "errorDateOrder": "La fecha de salida debe ser posterior a la fecha de entrada",
+    "errorCreate": "Error al crear reserva",
+    "errorConnection": "Error de conexión con el servidor"
+  },
+  "huesped": {
+    "title": "Registro de Huésped",
+    "subtitle": "Complete los datos del huésped",
+    "name": "Nombre",
+    "lastName": "Apellido",
+    "birthDate": "Fecha de Nacimiento",
+    "nationality": "Nacionalidad",
+    "phone": "Teléfono",
+    "reservationNumber": "Número de Reserva",
+    "save": "GUARDAR",
+    "saving": "Guardando...",
+    "errorCreate": "Error al registrar huésped",
+    "errorConnection": "Error de conexión con el servidor"
+  },
+  "busqueda": {
+    "title": "Búsqueda",
+    "subtitle": "Buscar, editar y eliminar registros",
+    "tabs": {
+      "reservations": "Reservas",
+      "guests": "Huéspedes"
+    },
+    "searchPlaceholder": "Buscar por ID...",
+    "searchButton": "BUSCAR",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "noReservations": "No se encontraron reservas",
+    "noGuests": "No se encontraron huéspedes",
+    "confirmTitle": "Confirmar eliminación",
+    "confirmMessage": "¿Está seguro de que desea eliminar este registro? Esta acción no se puede deshacer.",
+    "errorNotFoundReserva": "Reserva no encontrada",
+    "errorNotFoundHuesped": "Huésped no encontrado",
+    "errorConnection": "Error de conexión",
+    "errorUpdate": "Error al actualizar",
+    "errorDelete": "Error al eliminar",
+    "columns": {
+      "id": "ID",
+      "checkIn": "Fecha Entrada",
+      "checkOut": "Fecha Salida",
+      "value": "Valor",
+      "paymentMethod": "Forma de Pago",
+      "actions": "Acciones",
+      "name": "Nombre",
+      "lastName": "Apellido",
+      "birthDate": "F. Nacimiento",
+      "nationality": "Nacionalidad",
+      "phone": "Teléfono",
+      "reservation": "Reserva"
+    }
+  },
+  "payment": {
+    "credit": "Tarjeta de Crédito",
+    "debit": "Tarjeta de Débito",
+    "cash": "Dinero en efectivo"
+  },
+  "exito": {
+    "title": "Registro exitoso",
+    "message": "Los datos han sido guardados correctamente.",
+    "ok": "OK"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "newReservation": "Nouvelle Réservation",
+    "search": "Recherche",
+    "user": "Utilisateur",
+    "logout": "Déconnexion",
+    "system": "Système de Gestion",
+    "language": "Langue"
+  },
+  "login": {
+    "title": "Hotel Alura",
+    "subtitle": "Système de Gestion",
+    "user": "Utilisateur",
+    "userPlaceholder": "Entrez votre identifiant",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Entrez votre mot de passe",
+    "submit": "SE CONNECTER",
+    "loading": "Connexion...",
+    "errorLogin": "Erreur de connexion",
+    "errorConnection": "Erreur de connexion au serveur"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "description": "Système de gestion hôtelière Hotel Alura. Gérez les réservations et les clients rapidement et facilement.",
+    "reservationCard": "Réservations",
+    "reservationCardDesc": "Créer une nouvelle réservation",
+    "searchCard": "Recherche",
+    "searchCardDesc": "Rechercher réservations et clients"
+  },
+  "reserva": {
+    "title": "Nouvelle Réservation",
+    "subtitle": "Remplissez les détails de la réservation",
+    "checkIn": "Date d'arrivée",
+    "checkOut": "Date de départ",
+    "value": "Montant",
+    "perNight": "par nuit",
+    "paymentMethod": "Mode de paiement",
+    "next": "SUIVANT",
+    "saving": "Enregistrement...",
+    "errorDates": "Veuillez sélectionner les deux dates",
+    "errorDateOrder": "La date de départ doit être postérieure à la date d'arrivée",
+    "errorCreate": "Erreur lors de la création de la réservation",
+    "errorConnection": "Erreur de connexion au serveur"
+  },
+  "huesped": {
+    "title": "Enregistrement du client",
+    "subtitle": "Remplissez les informations du client",
+    "name": "Prénom",
+    "lastName": "Nom",
+    "birthDate": "Date de naissance",
+    "nationality": "Nationalité",
+    "phone": "Téléphone",
+    "reservationNumber": "Numéro de réservation",
+    "save": "ENREGISTRER",
+    "saving": "Enregistrement...",
+    "errorCreate": "Erreur lors de l'enregistrement du client",
+    "errorConnection": "Erreur de connexion au serveur"
+  },
+  "busqueda": {
+    "title": "Recherche",
+    "subtitle": "Rechercher, modifier et supprimer des enregistrements",
+    "tabs": {
+      "reservations": "Réservations",
+      "guests": "Clients"
+    },
+    "searchPlaceholder": "Rechercher par ID...",
+    "searchButton": "RECHERCHER",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "noReservations": "Aucune réservation trouvée",
+    "noGuests": "Aucun client trouvé",
+    "confirmTitle": "Confirmer la suppression",
+    "confirmMessage": "Êtes-vous sûr de vouloir supprimer cet enregistrement ? Cette action est irréversible.",
+    "errorNotFoundReserva": "Réservation non trouvée",
+    "errorNotFoundHuesped": "Client non trouvé",
+    "errorConnection": "Erreur de connexion",
+    "errorUpdate": "Erreur lors de la mise à jour",
+    "errorDelete": "Erreur lors de la suppression",
+    "columns": {
+      "id": "ID",
+      "checkIn": "Arrivée",
+      "checkOut": "Départ",
+      "value": "Montant",
+      "paymentMethod": "Mode de paiement",
+      "actions": "Actions",
+      "name": "Prénom",
+      "lastName": "Nom",
+      "birthDate": "Date naiss.",
+      "nationality": "Nationalité",
+      "phone": "Téléphone",
+      "reservation": "Réservation"
+    }
+  },
+  "payment": {
+    "credit": "Carte de crédit",
+    "debit": "Carte de débit",
+    "cash": "Espèces"
+  },
+  "exito": {
+    "title": "Enregistrement réussi",
+    "message": "Les données ont été enregistrées avec succès.",
+    "ok": "OK"
+  }
+}

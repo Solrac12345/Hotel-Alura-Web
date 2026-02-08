@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Home",
+    "newReservation": "New Reservation",
+    "search": "Search",
+    "user": "User",
+    "logout": "Log Out",
+    "system": "Management System",
+    "language": "Language"
+  },
+  "login": {
+    "title": "Hotel Alura",
+    "subtitle": "Management System",
+    "user": "Username",
+    "userPlaceholder": "Enter your username",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "submit": "LOG IN",
+    "loading": "Logging in...",
+    "errorLogin": "Login error",
+    "errorConnection": "Server connection error"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "description": "Hotel Alura management system. Manage reservations and guests quickly and easily.",
+    "reservationCard": "Reservations",
+    "reservationCardDesc": "Create a new reservation",
+    "searchCard": "Search",
+    "searchCardDesc": "Search reservations and guests"
+  },
+  "reserva": {
+    "title": "New Reservation",
+    "subtitle": "Fill in the reservation details",
+    "checkIn": "Check-in Date",
+    "checkOut": "Check-out Date",
+    "value": "Total",
+    "perNight": "per night",
+    "paymentMethod": "Payment Method",
+    "next": "NEXT",
+    "saving": "Saving...",
+    "errorDates": "Please select both dates",
+    "errorDateOrder": "Check-out date must be after check-in date",
+    "errorCreate": "Error creating reservation",
+    "errorConnection": "Server connection error"
+  },
+  "huesped": {
+    "title": "Guest Registration",
+    "subtitle": "Fill in the guest details",
+    "name": "First Name",
+    "lastName": "Last Name",
+    "birthDate": "Date of Birth",
+    "nationality": "Nationality",
+    "phone": "Phone",
+    "reservationNumber": "Reservation Number",
+    "save": "SAVE",
+    "saving": "Saving...",
+    "errorCreate": "Error registering guest",
+    "errorConnection": "Server connection error"
+  },
+  "busqueda": {
+    "title": "Search",
+    "subtitle": "Search, edit and delete records",
+    "tabs": {
+      "reservations": "Reservations",
+      "guests": "Guests"
+    },
+    "searchPlaceholder": "Search by ID...",
+    "searchButton": "SEARCH",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "noReservations": "No reservations found",
+    "noGuests": "No guests found",
+    "confirmTitle": "Confirm deletion",
+    "confirmMessage": "Are you sure you want to delete this record? This action cannot be undone.",
+    "errorNotFoundReserva": "Reservation not found",
+    "errorNotFoundHuesped": "Guest not found",
+    "errorConnection": "Connection error",
+    "errorUpdate": "Error updating",
+    "errorDelete": "Error deleting",
+    "columns": {
+      "id": "ID",
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "value": "Value",
+      "paymentMethod": "Payment Method",
+      "actions": "Actions",
+      "name": "First Name",
+      "lastName": "Last Name",
+      "birthDate": "Birth Date",
+      "nationality": "Nationality",
+      "phone": "Phone",
+      "reservation": "Reservation"
+    }
+  },
+  "payment": {
+    "credit": "Credit Card",
+    "debit": "Debit Card",
+    "cash": "Cash"
+  },
+  "exito": {
+    "title": "Registration successful",
+    "message": "The data has been saved successfully.",
+    "ok": "OK"
+  }
+}
